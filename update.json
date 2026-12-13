@@ -1,8 +1,6 @@
 {
   "csv_file": "doctors.csv",
   "db_version": 3000,
-  "csv_sha256": "b68e3049e5fd7e0031ff4c1b17e57af46d6881e952ab1568b10eb79cb6eecc89",
   "featured_version": 0,
-  "featured_file": "featured.json",
-  "featured_sha256": "7afe195b44f6dd5327b88ebf2a6543666053e2b2f3584c6990e8024749925feb"
+  "featured_file": "featured.json"
 }
