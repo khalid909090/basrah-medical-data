@@ -3,7 +3,7 @@
     { "doctor_id": 3000 },
     
     { "doctor_id": 2500,
-      "all_governorates": true
+      "all_governorates": false
     }
   ]
 }
