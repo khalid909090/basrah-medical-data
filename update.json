@@ -1,6 +1,6 @@
 {
   "csv_file": "doctors.csv",
-  "db_version": 3005,
+  "db_version": 3006,
   "featured_version": 9,
   "featured_file": "featured.json"
 }
